@@ -298,6 +298,7 @@
 - https://utrop.xr.se/
 - https://vst.unplug.red/
 - https://jumo-dl.pages.dev/
+- https://whatfont.texs.org/
 
 Kommandon:
 
